@@ -1,0 +1,51 @@
+[build-system]
+requires = ["uv_build>=0.9.16,<0.11"]
+build-backend = "uv_build"
+
+[project]
+name = "citationnet"
+version = "2.2.0"
+authors = [
+  { name="Malte Vogl", email="vogl@gea.mpg.de"}
+]
+description = "Create a scientific network visualization."
+readme = "README.md"
+requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+dependencies = [
+  "tqdm",
+  "requests",
+  "pandas",
+  "uvicorn",
+  "fastapi",
+  "jinja2",
+  "python-multipart",
+  "httpx",
+  "duckdb>=1.0",
+  "oasnap-reader>=0.2.0",
+]
+
+[project.urls]
+"Project Homepage" = "https://modelsen.gea.mpg.de"
+"Homepage" = "https://gitlab.gwdg.de/mpigea/dt/citationnet"
+"Issues" = "https://gitlab.gwdg.de/mpigea/dt/citationnet/-/issues"
+
+[dependency-groups]
+dev = [
+  "pytest",
+  "ruff",
+  "sphinx",
+  "myst-parser",
+]
+
+[tool.ruff.lint]
+select = ["ALL"]
+
+[tool.ruff]
+line-length = 120
+ignore = ["S101", "S311", "TD003", "ANN101", "N802", "N803", "N806"]

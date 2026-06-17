@@ -1,0 +1,9 @@
+.gitlab-ci.yml
+*src/citationnet
+*paper
+*docs
+*.github
+.readthedocs.yaml
+pyproject.toml
+tox.ini
+*env
